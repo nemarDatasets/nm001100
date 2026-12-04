@@ -1,0 +1,22 @@
+{
+  "onset": {
+    "Description": "Segment onset relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Pre-awakening PSG segment duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Sleep stage preceding serial awakening"
+  },
+  "last_sleep_stage": {
+    "Description": "Scored sleep stage of the final epoch prior to awakening"
+  },
+  "experience_category": {
+    "Description": "DREAM mentation report category upon awakening"
+  },
+  "case_id": {
+    "Description": "DREAM Records.csv Case ID"
+  }
+}

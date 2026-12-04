@@ -1,0 +1,36 @@
+{
+  "Name": "Tononi Serial Awakenings",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Francesca Siclari",
+    "Benjamin Baird",
+    "Lampros Perogamvros",
+    "Melanie Boly",
+    "Joshua LaRocque",
+    "Giulio Tononi"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "DOI": "10.26180/23306054.v4",
+      "URL": "https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/nn.4545",
+    "https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/1"
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Signed informed consent was obtained from all participants before the experiment, and ethical approval for the study was obtained from the University of Wisconsin - Madison Institutional Review Board. Signed informed consent was obtained from all participants before the experiment, and ethical approval for the study was obtained from the University of Wisconsin-Madison Institutional Review Board. (PMC5462120, Ethics statement)"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

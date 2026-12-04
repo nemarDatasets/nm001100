@@ -1,0 +1,19 @@
+{
+  "TaskName": "sleep",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": 60.0,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 119.998,
+  "RecordingType": "continuous",
+  "EEGReference": "Cz (EGI HydroCel GSN 256)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 257,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Serial-awakening high-density EEG sleep recordings (256-ch HydroCel GSN + Cz) paired with subjective dream mentation reports (DREAM database)."
+}
