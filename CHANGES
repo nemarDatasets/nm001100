@@ -1,2 +1,5 @@
+1.0.1 2026-12-04
+  - Expand dataset Name with descriptive subtitle (>= 25 chars) preserving Tononi Serial Awakenings provenance.
+
 1.0.0 2026-12-04
   - Initial clean BIDS release (CC-BY-4.0) prepared from source repository.

@@ -1,8 +1,8 @@
-# Tononi Serial Awakenings
+# Tononi Serial Awakenings: High-Density Sleep EEG and Dream Mentation
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Tononi Serial Awakenings. This deposit contains 39 participant(s); 287 EEG recording(s); task(s): sleep. Source record: https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/1.
+BIDS (raw) EEG dataset: Tononi Serial Awakenings: High-Density Sleep EEG and Dream Mentation. This deposit contains 39 participant(s); 287 EEG recording(s); task(s): sleep. Source record: https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/1.
 Dream EEG and Mentation (DREAM) database package: 287 high-density (256-channel HydroCel GSN + Cz, 500 Hz) serial-awakening sleep EEG recordings from 39 participants (9.57 hours), paired with dream experience reports.
 
 Dream EEG and Mentation (DREAM) dataset
