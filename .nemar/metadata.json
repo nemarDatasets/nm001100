@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Tononi Serial Awakenings: High-Density Sleep EEG and Dream Mentation",
+  "description": "This dataset contains 287 high-density (256-channel EGI HydroCel GSN, 500 Hz) sleep EEG recordings from 39 healthy participants, collected during serial awakenings in the sleep laboratory. Each awakening was followed by a structured interview about mental activity, yielding dream experience reports. The recordings support research into the neural correlates of dreaming and conscious experience during sleep.",
+  "methods_description": "Recordings were made at the Wisconsin Center for Sleep and Consciousness with a 256-channel high-density EEG system (Electrical Geodesics) and concurrent polysomnography. Awakenings were triggered at pseudorandom intervals by a 1.5 s computerized sound. Participants were then interviewed via intercom about their mental activity. Sleep was scored in 30-s epochs according to standard criteria.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Francesca Siclari": {
       "orcid": "0000-0003-2061-9719"
@@ -15,6 +20,29 @@
     },
     "Giulio Tononi": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "sleep"
+    },
+    {
+      "term": "dreaming"
+    },
+    {
+      "term": "serial awakenings"
+    },
+    {
+      "term": "dream mentation"
+    },
+    {
+      "term": "consciousness"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.26180/23306054.v4",
@@ -37,14 +65,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Tononi Serial Awakenings: High-Density Sleep EEG and Dream Mentation",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "8.12 GB (284 files)"
   ],
@@ -53,33 +78,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "High-density (256-channel) sleep EEG recorded during serial awakenings in 39 healthy participants, totaling 287 recordings (about 9.57 hours) and paired with structured reports of dream experience. Participants were awakened at pseudorandom times during NREM sleep and interviewed about their mental activity. The dataset supports research on the neural correlates of dreaming and conscious experience during sleep.",
-  "methods_description": "Sleep was recorded in the laboratory with a 256-channel high-density EEG system (EGI Geodesic) at 500 Hz, with concurrent polysomnography including submental EMG. Subjects were awakened at pseudorandom intervals by a 1.5 s computerized sound and underwent a structured interview about their mental activity. Reports were categorized as experience, experience without recall, or no experience. Data are raw with no preprocessing.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "high-density EEG"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "dreaming"
-    },
-    {
-      "term": "serial awakenings"
-    },
-    {
-      "term": "Consciousness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
-    }
-  ],
-  "source_hash": "2ec572d74501cbefc8ba399ab55dfeb7093c3330bbac0ad7d9678aff91873df7"
+  "source_hash": "5ad8803f53927ac14b1471f4c8a6a6d1d87b1e6770ebb9c5e23bfee5cc70576f"
 }
