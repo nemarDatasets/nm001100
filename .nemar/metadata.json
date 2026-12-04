@@ -1,0 +1,85 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Francesca Siclari": {
+      "orcid": "0000-0003-2061-9719"
+    },
+    "Benjamin Baird": {},
+    "Lampros Perogamvros": {},
+    "Melanie Boly": {
+      "orcid": "0000-0001-9584-0907"
+    },
+    "Joshua LaRocque": {
+      "orcid": "0000-0002-3697-9965"
+    },
+    "Giulio Tononi": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.26180/23306054.v4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/nn.4545",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001100",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001100",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Tononi Serial Awakenings",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "8.12 GB (284 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "High-density (256-channel) sleep EEG recorded during serial awakenings in 39 healthy participants, totaling 287 recordings (about 9.57 hours) and paired with structured reports of dream experience. Participants were awakened at pseudorandom times during NREM sleep and interviewed about their mental activity. The dataset supports research on the neural correlates of dreaming and conscious experience during sleep.",
+  "methods_description": "Sleep was recorded in the laboratory with a 256-channel high-density EEG system (EGI Geodesic) at 500 Hz, with concurrent polysomnography including submental EMG. Subjects were awakened at pseudorandom intervals by a 1.5 s computerized sound and underwent a structured interview about their mental activity. Reports were categorized as experience, experience without recall, or no experience. Data are raw with no preprocessing.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "dreaming"
+    },
+    {
+      "term": "serial awakenings"
+    },
+    {
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+    }
+  ],
+  "source_hash": "2ec572d74501cbefc8ba399ab55dfeb7093c3330bbac0ad7d9678aff91873df7"
+}
