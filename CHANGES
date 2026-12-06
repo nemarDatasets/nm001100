@@ -1,3 +1,6 @@
+1.0.2 2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+
 1.0.1 2026-12-04
   - Expand dataset Name with descriptive subtitle (>= 25 chars) preserving Tononi Serial Awakenings provenance.
 

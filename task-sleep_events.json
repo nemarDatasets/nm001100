@@ -1,14 +1,17 @@
 {
   "onset": {
     "Description": "Segment onset relative to recording start",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event onset"
   },
   "duration": {
     "Description": "Pre-awakening PSG segment duration",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event duration"
   },
   "trial_type": {
-    "Description": "Sleep stage preceding serial awakening"
+    "Description": "Sleep stage preceding serial awakening",
+    "LongName": "Event category"
   },
   "last_sleep_stage": {
     "Description": "Scored sleep stage of the final epoch prior to awakening"
