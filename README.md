@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Tononi Serial Awakenings: High-Density Sleep EEG and Dream Mentation. This deposit contains 39 participant(s); 287 EEG recording(s); task(s): sleep. Source record: https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/1.
+BIDS (raw) EEG dataset: Tononi Serial Awakenings: High-Density Sleep EEG and Dream Mentation. This deposit contains 39 participant(s); 287 EEG recording(s); task(s): sleep. Source record: https://doi.org/10.26180/23306054.v4 (Version 4; https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/4).
 Dream EEG and Mentation (DREAM) database package: 287 high-density (256-channel HydroCel GSN + Cz, 500 Hz) serial-awakening sleep EEG recordings from 39 participants (9.57 hours), paired with dream experience reports.
 
 Dream EEG and Mentation (DREAM) dataset
@@ -105,7 +105,7 @@ Raw data (no preprocessing)
 
 ## Citation and contact
 
-Francesca Siclari, Benjamin Baird, Lampros Perogamvros, Melanie Boly, Joshua LaRocque, Giulio Tononi. "Tononi Serial Awakenings". https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/1. This deposit is a signal-identical BIDS conversion of that release.
+Francesca Siclari, Benjamin Baird, Lampros Perogamvros, Melanie Boly, Joshua LaRocque, Giulio Tononi. "Tononi Serial Awakenings". https://doi.org/10.26180/23306054.v4 (Version 4; https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/4).
 
 ## Conversion
 
@@ -118,4 +118,4 @@ Converted to BIDS EEG (`DatasetType`: `raw`) using MNE-BIDS without altering the
 
 ## At a glance
 
-- 39 participant(s); 287 EEG recording(s); task(s): sleep; device (sidecar): n/a; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
+- 39 participant(s); 287 EEG recording(s); task(s): sleep; device (sidecar): n/a; sampling 500.0 Hz.

@@ -21,16 +21,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.26180/23306054.v4",
-      "URL": "https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/1"
+      "Version": "4",
+      "URL": "https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/4"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/nn.4545",
-    "https://bridges.monash.edu/articles/dataset/Tononi_Serial_Awakenings/23306054/1"
+    "https://doi.org/10.26180/23306054.v4"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "Signed informed consent was obtained from all participants before the experiment, and ethical approval for the study was obtained from the University of Wisconsin - Madison Institutional Review Board. Signed informed consent was obtained from all participants before the experiment, and ethical approval for the study was obtained from the University of Wisconsin-Madison Institutional Review Board. (PMC5462120, Ethics statement)"
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the Monash Bridges v4 data release (https://doi.org/10.26180/23306054.v4, Version 4) and Siclari et al. (2017, Nature Neuroscience, https://doi.org/10.1038/nn.4545)."
 }

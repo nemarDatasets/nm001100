@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Tononi Serial Awakenings`.
+Automated signal quality and feasibility summary for `Tononi Serial Awakenings: High-Density Sleep EEG and Dream Mentation`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

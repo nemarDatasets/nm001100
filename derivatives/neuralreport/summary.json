@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-04T02:17:53+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Tononi Serial Awakenings",
+  "dataset_title": "Tononi Serial Awakenings: High-Density Sleep EEG and Dream Mentation",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
