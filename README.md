@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001100-blue)](https://doi.org/10.82901/nemar.nm001100)
+
 # Tononi Serial Awakenings: High-Density Sleep EEG and Dream Mentation
 
 ## What this dataset is
