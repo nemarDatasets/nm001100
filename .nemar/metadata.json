@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Tononi Serial Awakenings: High-Density Sleep EEG and Dream Mentation",
-  "description": "High-density (256-channel) sleep EEG from 39 healthy participants, collected during serial awakenings in the sleep laboratory, with 287 recordings paired with structured reports of dream experience. Participants were awakened at pseudorandom intervals and interviewed about their mental activity, which allows EEG correlates of dreaming to be studied. The dataset is part of the Dream EEG and Mentation (DREAM) database.",
-  "methods_description": "Recordings were made at the Wisconsin Center for Sleep and Consciousness with a 256-channel EGI HydroCel GSN high-density EEG system at 500 Hz, together with concurrent Alice polysomnography. Awakenings were triggered by a 1.5 s computerized sound at pseudorandom intervals, irrespective of sleep stage. Participants then completed a structured interview by intercom about their mental activity. Sleep was scored in 30-s epochs by standard criteria.",
+  "description": "High-density (256-channel) serial-awakening sleep EEG recordings from 39 healthy participants, totaling 287 recordings sampled at 500 Hz. Participants were awakened at pseudorandom times during the night and interviewed about their mental activity, so each recording is paired with a dream experience report. The dataset supports investigation of the neural correlates of dreaming and conscious experience during sleep.",
+  "methods_description": "Recordings were made at the Wisconsin Center for Sleep and Consciousness with a 256-channel hd-EEG system (Electrical Geodesics) and concurrent polysomnography, including submental EMG. Four electrodes at the outer canthi monitored eye movements. Participants were awakened at pseudorandom intervals by a 1.5 s computerized sound and then completed a structured interview by intercom about their mental activity. Sleep was scored in 30-s epochs by standard criteria.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,13 +33,18 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "dreaming"
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
     },
     {
       "term": "serial awakenings"
     },
     {
       "term": "dream mentation"
+    },
+    {
+      "term": "NREM sleep"
     }
   ],
   "related_identifiers": [
@@ -80,5 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7d5b4b47e164070aa798a36945e471f615a83b3a2fa001f7fd7bb0b5eb4f1825"
+  "source_hash": "265a6ded8a7f405af5dc4efc1611a4bf3f070f8a0ad8d4b45dbee71d59c885b6"
 }
